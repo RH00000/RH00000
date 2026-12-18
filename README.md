@@ -22,8 +22,6 @@
 Open-source Chrome extension for planning a UT degree. I rebuilt the catalog scraper (7,769 Spring 2027 courses) and shipped search and planner fixes.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[Xiamen Mahjong Platform](https://github.com/RH00000/mahjong_platform)**<br>
@@ -32,6 +30,8 @@ Open-source Chrome extension for planning a UT degree. I rebuilt the catalog scr
 Real-time 4-player mahjong with my family's rules (gold wilds, 游金). The server decides every move, games replay from a seed, and it held 3,200 concurrent players at 7.4 ms p99 in a k6 load test.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[Guitar Tab Fingering Optimizer](https://github.com/RH00000/guitar_tab_fingering_optimizer)**<br>
@@ -40,8 +40,6 @@ Real-time 4-player mahjong with my family's rules (gold wilds, 游金). The serv
 Finds the least effortful fingering for a whole song as a shortest path over a layered graph, then animates it on a fretboard.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[Pixling](https://github.com/KernyMC/pixling-hacktx26/tree/systems)**<br>
@@ -50,6 +48,8 @@ Finds the least effortful fingering for a whole song as a shortest path over a l
 16-bit pixel pet that grows when you finish real-world quests, checked from photos by Gemini. I built the theming, evolutions, and cry-based sounds.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[Confidence-Based ResNet Cascades](https://github.com/RH00000/UH_RTS_Research_ML)**<br>
