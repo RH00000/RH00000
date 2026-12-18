@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=BF5700&center=true&vCenter=true&width=520&height=50&lines=Hi%2C+I'm+Richard+Huang;shortest+paths+over+guitar+tabs;early+exits+for+ResNets;pixel+pets+that+evolve" alt="Hi, I'm Richard Huang" />
 
-**Applied math & CS student at UT Austin.** I like turning messy problems into graphs and shipping what comes out.
+**Applied math & CS student at UT Austin.** 
 
 [LinkedIn](https://www.linkedin.com/in/ruiyang-huang-b37a8b31b/) · [Email](mailto:richardhuangxm@gmail.com)
 
