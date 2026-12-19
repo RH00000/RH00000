@@ -76,7 +76,3 @@ Can Gemini predict which psychology studies replicate? Ensembled prompts and rec
 </p>
 
 <sub>Also: SQL · HTML/CSS · WXT · CUDA · k6 · NumPy · Pandas · Matplotlib · NetworkX</sub>
-
----
-
-<p align="center"><sub>Off the keyboard: guitar, J-pop, and mahjong.</sub></p>
